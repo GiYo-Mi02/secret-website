@@ -1,0 +1,8 @@
+{
+  "name": "Memory Sketchbook",
+  "description": "An interactive 3D memory scrapbook and love letter for Gio & Bri, themed around warm sketch paper and romantic milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
